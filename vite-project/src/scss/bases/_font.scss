@@ -13,29 +13,33 @@ h4,
 h1 {
   font-size: 36px;
   font-weight: 600;
-  text-align: center;
 }
 
 h2 {
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 600;
-  text-align: center;
 }
 
 h3 {
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 22px;
+  font-weight: 500;
 }
 
 h4 {
-  font-size: 16px;
-  font-weight: 400;
+  font-size: 14px;
+  font-weight: 300;
 }
 
 .smaller-font-size {
   font-size: 14px;
+  font-weight: 300;
+}
+
+.thin-font-size {
+  font-size: 16px;
+  font-style: normal;
   font-weight: 400;
-  text-align: center;
+  line-height: 140%; /* 22.4px */
 }
 
 .whitetxt {
@@ -48,4 +52,14 @@ a {
   font-family: $font-exo;
   font-size: 16px;
   font-weight: 500;
+}
+
+.button {
+  display: flex;
+  padding: 14px 32px;
+  gap: 10px;
+  border-radius: 4px;
+  background: var(--first-color, #4177dc);
+  color: white;
+  width: 149px;
 }
